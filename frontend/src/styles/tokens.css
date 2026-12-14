@@ -1,0 +1,40 @@
+:root {
+  --navy-950: #0b1d3a;
+  --navy-900: #163464;
+  --navy-800: #193b70;
+  --navy-700: #1f4782;
+
+  --gold-500: #c99738;
+  --gold-400: #d4a243;
+  --gold-300: #e6b85c;
+  --gold-200: #f5d487;
+  --gold-50: #fef6e4;
+
+  --slate-900: #0f172a;
+  --slate-800: #1e293b;
+  --slate-700: #334155;
+  --slate-500: #64748b;
+  --slate-300: #cbd5e1;
+  --slate-200: #e2e8f0;
+  --slate-100: #f1f5f9;
+  --slate-50: #f8fafc;
+
+  --bg-page: #f4f6fa;
+  --surface: #ffffff;
+  --border-subtle: #e6ebf2;
+
+  --green-700: #15803d;
+  --green-600: #16a34a;
+  --green-100: #dcfce7;
+  --green-800: #166534;
+
+  --red-700: #b91c1c;
+  --red-600: #dc2626;
+  --red-100: #fee2e2;
+  --red-200: #fecaca;
+  --red-50: #fef2f2;
+  --red-900: #991b1b;
+
+  --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+}

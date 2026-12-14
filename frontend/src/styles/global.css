@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  background-image: radial-gradient(
+    circle at top right,
+    rgba(201, 151, 56, 0.08),
+    transparent 42%
+  );
+  color: var(--slate-800);
+  line-height: 1.6;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-container {
+  max-width: 1140px;
+  width: 100%;
+  margin: -2.25rem auto 0;
+  padding: 0 1.25rem 2.5rem;
+  flex: 1;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  color: var(--navy-950);
+}
+
+.btn {
+  min-height: 44px;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-800) 100%);
+  color: var(--surface);
+  flex: 1;
+  box-shadow: 0 4px 12px rgba(11, 29, 58, 0.2);
+}
+
+.btn-primary:hover:not(:disabled) {
+  box-shadow: 0 6px 16px rgba(11, 29, 58, 0.28);
+}
+
+.btn-secondary {
+  background-color: var(--slate-200);
+  color: var(--slate-700);
+}
+
+.btn-secondary:hover {
+  background-color: var(--slate-300);
+}
+
+.btn-outline {
+  background-color: var(--slate-100);
+  color: var(--navy-950);
+}
+
+.btn-outline:hover {
+  background-color: var(--slate-200);
+}
+
+.btn-book {
+  background-color: var(--gold-500);
+  color: var(--navy-950);
+}
+
+.btn-book:hover {
+  background-color: #dfb052;
+}
+
+.btn-free {
+  background-color: var(--green-600);
+  color: var(--surface);
+}
+
+.btn-free:hover {
+  background-color: var(--green-700);
+}
+
+.btn-danger {
+  background-color: var(--red-100);
+  color: var(--red-700);
+}
+
+.btn-danger:hover {
+  background-color: var(--red-200);
+}
